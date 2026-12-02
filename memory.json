@@ -1022,6 +1022,39 @@
       "time": "2026-11-30T12:00:08.654609-05:00",
       "portfolio_value": 90859.86,
       "buying_power": 213575.91
+    },
+    {
+      "time": "2026-12-02T12:00:01.797876-05:00",
+      "portfolio_value": 91149.26,
+      "buying_power": 214521.05,
+      "positions": [
+        {
+          "symbol": "ASO",
+          "pl_pct": -2.26,
+          "pl_dollar": -368.95
+        },
+        {
+          "symbol": "DD",
+          "pl_pct": 26.72,
+          "pl_dollar": 1956.44
+        },
+        {
+          "symbol": "DFIN",
+          "pl_pct": 0.66,
+          "pl_dollar": 25.8
+        },
+        {
+          "symbol": "GME",
+          "pl_pct": -2.26,
+          "pl_dollar": -380.95
+        },
+        {
+          "symbol": "LLY",
+          "pl_pct": 42.51,
+          "pl_dollar": 12232.07
+        }
+      ],
+      "is_friday_close": false
     }
   ],
   "daily_pnl": [
@@ -1480,11 +1513,11 @@
       "vs_spy_pct": 1.09
     }
   ],
-  "last_monitor_run": "2026-11-25T09:45:08.373908-05:00",
+  "last_monitor_run": "2026-12-02T12:00:01.797876-05:00",
   "last_friday_cleanup": "2026-11-06T00:00:00Z",
   "last_runs": {
     "execute": "2026-11-30",
-    "monitor_midweek": "2026-11-25",
+    "monitor_midweek": "2026-12-02",
     "monitor_friday": "2026-11-20"
   }
 }
