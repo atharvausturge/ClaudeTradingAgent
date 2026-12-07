@@ -1,164 +1,179 @@
 {
-  "week_of": "2026-11-29",
-  "week_thesis": "This week defensive, consumer\u2011cyclical and healthcare sectors are leading as XLV and XLY outpace the market, while technology (XLK) remains weak. Swing\u2011trade setups favor names in the strong sectors with analyst upside and no earnings\u2011chase risk, avoiding tech stocks that are lagging the broader market.",
-  "buys": [],
+  "week_of": "2026-12-06",
+  "week_thesis": "Healthcare (XLV) and consumer discretionary (XLY) are the top\u2011performing sectors this week, outpacing the market, while technology (XLK) remains weak. Swing\u2011trade setups should focus on names in the leading sectors that have analyst upside and no earnings\u2011chase risk, avoiding tech\u2011heavy stocks that are lagging the broader market.",
+  "buys": [
+    {
+      "symbol": "AZTA",
+      "combined_score": 1.0,
+      "tech_score": 1.0,
+      "sentiment_score": 1.0,
+      "reasoning": "Base 5 +1 for XLV sector +16.8% (>+5%)",
+      "confidence": "high",
+      "qty_pct": 0.18
+    },
+    {
+      "symbol": "KSS",
+      "combined_score": 0.9874,
+      "tech_score": 0.975,
+      "sentiment_score": 1.0,
+      "reasoning": "Base 5 +1 for XLY sector +10.9% (>+5%)",
+      "confidence": "high",
+      "qty_pct": 0.18
+    }
+  ],
   "close_positions": [],
   "close_reasoning": {},
   "hold_positions": [
-    "ASO",
     "DD",
     "DFIN",
-    "GME",
     "LLY"
   ],
   "hold_reasoning": {
-    "ASO": "+4.7%, held 6 days",
-    "DD": "+26.7%, held 76 days",
-    "DFIN": "+0.7%, held 6 days",
-    "GME": "+0.6%, held 13 days",
-    "LLY": "+40.7%, held 195 days"
+    "DD": "+29.5%, held 83 days",
+    "DFIN": "-1.5%, held 13 days",
+    "LLY": "+43.6%, held 202 days"
   },
   "skip_reasoning": {},
   "scoring_breakdown": {
-    "ASO": {
+    "AZTA": {
       "combined": 1.0,
       "tech_norm": 1.0,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; neutral analyst target"
+      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
     },
-    "AZTA": {
-      "combined": 0.7833,
-      "tech_norm": 0.567,
+    "KSS": {
+      "combined": 0.9874,
+      "tech_norm": 0.975,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Sector XLV +12.1% vs SPY gives +1; analyst upside +8%"
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
     },
-    "RXO": {
-      "combined": 0.2555,
-      "tech_norm": 0.511,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Neutral sector XLI and modest analyst upside"
-    },
-    "GME": {
-      "combined": 0.7284,
-      "tech_norm": 0.457,
+    "CBRL": {
+      "combined": 0.846,
+      "tech_norm": 0.692,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; strong analyst upside +25%"
-    },
-    "ENR": {
-      "combined": 0.2208,
-      "tech_norm": 0.442,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Neutral sector XLI and analyst downside"
-    },
-    "OSW": {
-      "combined": 0.6781,
-      "tech_norm": 0.356,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; analyst upside +5%"
-    },
-    "PGNY": {
-      "combined": 0.6668,
-      "tech_norm": 0.334,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLV +12.1% vs SPY gives +1; analyst upside +3.7%"
-    },
-    "CROX": {
-      "combined": 0.6494,
-      "tech_norm": 0.299,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; analyst upside +1.6%"
-    },
-    "DFIN": {
-      "combined": 0.6317,
-      "tech_norm": 0.263,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK -8.1% caps score at 6 despite analyst upside +14%"
-    },
-    "PTC": {
-      "combined": 0.6153,
-      "tech_norm": 0.231,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK -8.1% caps score at 6 despite modest analyst upside"
-    },
-    "OPCH": {
-      "combined": 0.6061,
-      "tech_norm": 0.212,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLV +12.1% vs SPY gives +1; analyst downside"
-    },
-    "TSN": {
-      "combined": 0.5736,
-      "tech_norm": 0.147,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLP +14.5% vs SPY gives +1; analyst upside"
-    },
-    "EPAM": {
-      "combined": 0.5708,
-      "tech_norm": 0.142,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK -8.1% caps score at 6 despite analyst upside"
-    },
-    "WWW": {
-      "combined": 0.5606,
-      "tech_norm": 0.121,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; analyst near parity"
-    },
-    "HAS": {
-      "combined": 0.513,
-      "tech_norm": 0.026,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLY +8.8% vs SPY gives +1; analyst upside +13%"
-    },
-    "OLLI": {
-      "combined": 0.5101,
-      "tech_norm": 0.02,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Sector XLP +14.5% vs SPY gives +1; analyst upside"
-    },
-    "TDC": {
-      "combined": 0.5098,
-      "tech_norm": 0.02,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK -8.1% caps score at 6 despite analyst downside"
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% but CHASE RISK caps max at 6"
     },
     "TRUP": {
-      "combined": 0.0054,
-      "tech_norm": 0.011,
+      "combined": 0.3104,
+      "tech_norm": 0.621,
       "sentiment_norm": 0.0,
       "ai_raw_score": 5,
-      "ai_reason": "Sector XLF modest +3.4% and analyst downside"
+      "ai_reason": "Base 5, sector XLF +3.3% gives no adjustment"
     },
-    "ATEN": {
-      "combined": 0.5044,
-      "tech_norm": 0.009,
+    "PTC": {
+      "combined": 0.2945,
+      "tech_norm": 0.589,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6 but no upward boost"
+    },
+    "RXO": {
+      "combined": 0.2814,
+      "tech_norm": 0.563,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
+    },
+    "OSW": {
+      "combined": 0.7374,
+      "tech_norm": 0.475,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK -8.1% caps score at 6 despite analyst upside"
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
     },
-    "ACHC": {
-      "combined": 0.25,
+    "ENOV": {
+      "combined": 0.6976,
+      "tech_norm": 0.395,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
+    },
+    "CROX": {
+      "combined": 0.6596,
+      "tech_norm": 0.319,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
+    },
+    "FCN": {
+      "combined": 0.1194,
+      "tech_norm": 0.239,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
+    },
+    "VNT": {
+      "combined": 0.1156,
+      "tech_norm": 0.231,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6 but no boost"
+    },
+    "VSXY": {
+      "combined": 0.6002,
+      "tech_norm": 0.2,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% and CHASE RISK caps max at 6"
+    },
+    "EPAM": {
+      "combined": 0.0843,
+      "tech_norm": 0.169,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
+    },
+    "COLM": {
+      "combined": 0.5552,
+      "tech_norm": 0.11,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
+    },
+    "ENR": {
+      "combined": 0.0506,
+      "tech_norm": 0.101,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
+    },
+    "PVH": {
+      "combined": 0.5286,
+      "tech_norm": 0.057,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLY sector +10.9% and CHASE RISK caps max at 6"
+    },
+    "DFIN": {
+      "combined": 0.022,
+      "tech_norm": 0.044,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
+    },
+    "BSY": {
+      "combined": 0.0061,
+      "tech_norm": 0.012,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
+    },
+    "OPCH": {
+      "combined": 0.5042,
+      "tech_norm": 0.008,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
+    },
+    "YOU": {
+      "combined": 0.0,
       "tech_norm": 0.0,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": null,
-      "ai_reason": null
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 5,
+      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
     }
   }
 }
