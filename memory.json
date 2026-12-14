@@ -721,6 +721,39 @@
       "pl_pct": -3.82,
       "pl_dollar": -644.17,
       "reason": "auto-closed"
+    },
+    {
+      "time": "2026-12-14T09:45:07.644129-05:00",
+      "action": "BUY",
+      "symbol": "CBRL",
+      "qty": 234,
+      "price": 67.0,
+      "stop_price": 63.65,
+      "reasoning": "Consumer sector XLY +11.2% vs SPY gives +1; modest analyst upside",
+      "confidence": "high",
+      "filled": true
+    },
+    {
+      "time": "2026-12-14T09:45:07.644129-05:00",
+      "action": "BUY",
+      "symbol": "ENOV",
+      "qty": 556,
+      "price": 28.34,
+      "stop_price": 26.92,
+      "reasoning": "Healthcare sector XLV +14% vs SPY gives +1; strong analyst upside",
+      "confidence": "high",
+      "filled": true
+    },
+    {
+      "time": "2026-12-14T09:45:07.644129-05:00",
+      "action": "BUY",
+      "symbol": "TENB",
+      "qty": 47,
+      "price": 53.37,
+      "stop_price": 50.7,
+      "reasoning": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color",
+      "confidence": "high",
+      "filled": true
     }
   ],
   "weekly_summaries": [
@@ -749,6 +782,15 @@
       "actions": [
         "BUY 330 AZTA @ $49.78 | stop $47.29",
         "BUY 573 KSS @ $26.61 | stop $25.28"
+      ]
+    },
+    {
+      "week_of": "2026-12-14",
+      "thesis": "This week defensive and consumer\u2011cyclical names, especially healthcare (XLV) and consumer discretionary (XLY), dominate as they outpace the market, while technology (XLK) remains weak. Swing\u2011trade focus should stay on sector\u2011leading stocks with analyst upside and no earnings\u2011chase risk, avoiding tech\u2011heavy names that are lagging the broader market.",
+      "actions": [
+        "BUY 234 CBRL @ $67.00 | stop $63.65",
+        "BUY 556 ENOV @ $28.34 | stop $26.92",
+        "BUY 47 TENB @ $53.37 | stop $50.70"
       ]
     }
   ],
@@ -1217,6 +1259,11 @@
         }
       ],
       "is_friday_close": true
+    },
+    {
+      "time": "2026-12-14T09:45:07.644129-05:00",
+      "portfolio_value": 86548.93,
+      "buying_power": 247608.93
     }
   ],
   "daily_pnl": [
@@ -1755,7 +1802,7 @@
   "last_monitor_run": "2026-12-11T13:15:07.986870-05:00",
   "last_friday_cleanup": "2026-11-06T00:00:00Z",
   "last_runs": {
-    "execute": "2026-12-07",
+    "execute": "2026-12-14",
     "monitor_midweek": "2026-12-09",
     "monitor_friday": "2026-12-11"
   }
