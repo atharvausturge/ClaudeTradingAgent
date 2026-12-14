@@ -1,22 +1,31 @@
 {
-  "week_of": "2026-12-06",
-  "week_thesis": "Healthcare (XLV) and consumer discretionary (XLY) are the top\u2011performing sectors this week, outpacing the market, while technology (XLK) remains weak. Swing\u2011trade setups should focus on names in the leading sectors that have analyst upside and no earnings\u2011chase risk, avoiding tech\u2011heavy stocks that are lagging the broader market.",
+  "week_of": "2026-12-14",
+  "week_thesis": "This week defensive and consumer\u2011cyclical names, especially healthcare (XLV) and consumer discretionary (XLY), dominate as they outpace the market, while technology (XLK) remains weak. Swing\u2011trade focus should stay on sector\u2011leading stocks with analyst upside and no earnings\u2011chase risk, avoiding tech\u2011heavy names that are lagging the broader market.",
   "buys": [
     {
-      "symbol": "AZTA",
+      "symbol": "CBRL",
       "combined_score": 1.0,
       "tech_score": 1.0,
       "sentiment_score": 1.0,
-      "reasoning": "Base 5 +1 for XLV sector +16.8% (>+5%)",
+      "reasoning": "Consumer sector XLY +11.2% vs SPY gives +1; modest analyst upside",
       "confidence": "high",
       "qty_pct": 0.18
     },
     {
-      "symbol": "KSS",
-      "combined_score": 0.9874,
-      "tech_score": 0.975,
+      "symbol": "ENOV",
+      "combined_score": 0.8853,
+      "tech_score": 0.771,
       "sentiment_score": 1.0,
-      "reasoning": "Base 5 +1 for XLY sector +10.9% (>+5%)",
+      "reasoning": "Healthcare sector XLV +14% vs SPY gives +1; strong analyst upside",
+      "confidence": "high",
+      "qty_pct": 0.18
+    },
+    {
+      "symbol": "TENB",
+      "combined_score": 0.8127,
+      "tech_score": 0.625,
+      "sentiment_score": 1.0,
+      "reasoning": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color",
       "confidence": "high",
       "qty_pct": 0.18
     }
@@ -25,155 +34,153 @@
   "close_reasoning": {},
   "hold_positions": [
     "DD",
-    "DFIN",
     "LLY"
   ],
   "hold_reasoning": {
-    "DD": "+29.5%, held 83 days",
-    "DFIN": "-1.5%, held 13 days",
-    "LLY": "+43.6%, held 202 days"
+    "DD": "+24.7%, held 90 days",
+    "LLY": "+39.1%, held 209 days"
   },
   "skip_reasoning": {},
   "scoring_breakdown": {
-    "AZTA": {
+    "CBRL": {
       "combined": 1.0,
       "tech_norm": 1.0,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
-    },
-    "KSS": {
-      "combined": 0.9874,
-      "tech_norm": 0.975,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
-    },
-    "CBRL": {
-      "combined": 0.846,
-      "tech_norm": 0.692,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% but CHASE RISK caps max at 6"
-    },
-    "TRUP": {
-      "combined": 0.3104,
-      "tech_norm": 0.621,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, sector XLF +3.3% gives no adjustment"
-    },
-    "PTC": {
-      "combined": 0.2945,
-      "tech_norm": 0.589,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6 but no upward boost"
-    },
-    "RXO": {
-      "combined": 0.2814,
-      "tech_norm": 0.563,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
-    },
-    "OSW": {
-      "combined": 0.7374,
-      "tech_norm": 0.475,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
+      "ai_reason": "Consumer sector XLY +11.2% vs SPY gives +1; modest analyst upside"
     },
     "ENOV": {
-      "combined": 0.6976,
-      "tech_norm": 0.395,
+      "combined": 0.8853,
+      "tech_norm": 0.771,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
+      "ai_reason": "Healthcare sector XLV +14% vs SPY gives +1; strong analyst upside"
     },
-    "CROX": {
-      "combined": 0.6596,
-      "tech_norm": 0.319,
+    "TRUP": {
+      "combined": 0.5755,
+      "tech_norm": 0.651,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Financial sector XLF neutral; slight analyst downside"
+    },
+    "TENB": {
+      "combined": 0.8127,
+      "tech_norm": 0.625,
       "sentiment_norm": 1.0,
       "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
+      "ai_reason": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color"
+    },
+    "OSW": {
+      "combined": 0.7623,
+      "tech_norm": 0.525,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Consumer sector XLY +11.2% adds +1; modest upside"
     },
     "FCN": {
-      "combined": 0.1194,
-      "tech_norm": 0.239,
-      "sentiment_norm": 0.0,
+      "combined": 0.5078,
+      "tech_norm": 0.516,
+      "sentiment_norm": 0.5,
       "ai_raw_score": 5,
-      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
-    },
-    "VNT": {
-      "combined": 0.1156,
-      "tech_norm": 0.231,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6 but no boost"
-    },
-    "VSXY": {
-      "combined": 0.6002,
-      "tech_norm": 0.2,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% and CHASE RISK caps max at 6"
-    },
-    "EPAM": {
-      "combined": 0.0843,
-      "tech_norm": 0.169,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
-    },
-    "COLM": {
-      "combined": 0.5552,
-      "tech_norm": 0.11,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% (>+5%)"
-    },
-    "ENR": {
-      "combined": 0.0506,
-      "tech_norm": 0.101,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, sector XLI +3.7% gives no adjustment"
-    },
-    "PVH": {
-      "combined": 0.5286,
-      "tech_norm": 0.057,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLY sector +10.9% and CHASE RISK caps max at 6"
-    },
-    "DFIN": {
-      "combined": 0.022,
-      "tech_norm": 0.044,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
-    },
-    "BSY": {
-      "combined": 0.0061,
-      "tech_norm": 0.012,
-      "sentiment_norm": 0.0,
-      "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
-    },
-    "OPCH": {
-      "combined": 0.5042,
-      "tech_norm": 0.008,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Base 5 +1 for XLV sector +16.8% (>+5%)"
+      "ai_reason": "Industrials sector XLI neutral; news neutral"
     },
     "YOU": {
-      "combined": 0.0,
-      "tech_norm": 0.0,
-      "sentiment_norm": 0.0,
+      "combined": 0.4833,
+      "tech_norm": 0.467,
+      "sentiment_norm": 0.5,
       "ai_raw_score": 5,
-      "ai_reason": "Base 5, XLK sector -9.6% caps max at 6"
+      "ai_reason": "Tech sector XLK lagging caps at 6 but no bullish catalyst"
+    },
+    "VVV": {
+      "combined": 0.7118,
+      "tech_norm": 0.424,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Consumer sector XLY +11.2% adds +1; neutral news"
+    },
+    "AZTA": {
+      "combined": 0.6946,
+      "tech_norm": 0.389,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Healthcare sector XLV +14% adds +1; strong analyst upside"
+    },
+    "VNT": {
+      "combined": 0.6907,
+      "tech_norm": 0.381,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Tech sector XLK lagging caps at 6; AI certification news adds bullish edge"
+    },
+    "RXO": {
+      "combined": 0.6755,
+      "tech_norm": 0.351,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Industrials sector XLI neutral; Gartner MQ leader news adds +1"
+    },
+    "BOX": {
+      "combined": 0.423,
+      "tech_norm": 0.346,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Tech sector XLK lagging caps at 6; no catalyst, stays at baseline"
+    },
+    "EPAM": {
+      "combined": 0.4098,
+      "tech_norm": 0.32,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Tech sector XLK lagging caps at 6; no catalyst"
+    },
+    "PTC": {
+      "combined": 0.1446,
+      "tech_norm": 0.289,
+      "sentiment_norm": 0.0,
+      "ai_raw_score": 4,
+      "ai_reason": "Tech sector XLK lagging caps at 6; insider sale negative sentiment reduces score"
+    },
+    "ATEN": {
+      "combined": 0.3069,
+      "tech_norm": 0.114,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Tech sector XLK lagging caps at 6; pricing offering neutral"
+    },
+    "ACM": {
+      "combined": 0.3064,
+      "tech_norm": 0.113,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Industrials sector XLI neutral; operational update neutral"
+    },
+    "NXST": {
+      "combined": 0.301,
+      "tech_norm": 0.102,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Comm Services XLC +7.6% adds +1 but merger freeze news drags back to baseline"
+    },
+    "PGNY": {
+      "combined": 0.524,
+      "tech_norm": 0.048,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Healthcare sector XLV +14% adds +1; modest analyst upside"
+    },
+    "ACN": {
+      "combined": 0.5059,
+      "tech_norm": 0.012,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 6,
+      "ai_reason": "Tech sector XLK lagging caps at 6; multiple positive Accenture news adds bullish color"
+    },
+    "BAH": {
+      "combined": 0.25,
+      "tech_norm": 0.0,
+      "sentiment_norm": 0.5,
+      "ai_raw_score": 5,
+      "ai_reason": "Industrials sector XLI neutral; price >10% above analyst target caps score at 5"
     }
   }
 }
