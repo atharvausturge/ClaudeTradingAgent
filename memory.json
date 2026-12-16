@@ -1808,6 +1808,17 @@
       "invested_pct": 94.9,
       "spy_daily_pct": -0.1,
       "vs_spy_pct": -0.68
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 84576.41,
+      "daily_pl_dollar": 78.03,
+      "daily_pl_pct": 0.09,
+      "open_positions": 3,
+      "realized_today_dollar": 0,
+      "invested_pct": 59.6,
+      "spy_daily_pct": -1.27,
+      "vs_spy_pct": 1.36
     }
   ],
   "last_monitor_run": "2026-12-11T13:15:07.986870-05:00",
