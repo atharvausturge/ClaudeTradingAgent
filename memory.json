@@ -754,6 +754,24 @@
       "reasoning": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color",
       "confidence": "high",
       "filled": true
+    },
+    {
+      "time": "2026-12-16T09:45:08.250754-05:00",
+      "action": "STOP_TRIGGERED",
+      "symbol": "ENOV",
+      "fill_price": 26.8,
+      "pl_pct": -5.43,
+      "pl_dollar": -856.24,
+      "reason": "stop loss triggered"
+    },
+    {
+      "time": "2026-12-16T09:45:08.250754-05:00",
+      "action": "STOP_TRIGGERED",
+      "symbol": "CBRL",
+      "fill_price": 63.62,
+      "pl_pct": -5.04,
+      "pl_dollar": -790.92,
+      "reason": "stop loss triggered"
     }
   ],
   "weekly_summaries": [
@@ -1264,6 +1282,29 @@
       "time": "2026-12-14T09:45:07.644129-05:00",
       "portfolio_value": 86548.93,
       "buying_power": 247608.93
+    },
+    {
+      "time": "2026-12-16T09:45:08.250754-05:00",
+      "portfolio_value": 83884.06,
+      "buying_power": 275891.99,
+      "positions": [
+        {
+          "symbol": "DD",
+          "pl_pct": 19.55,
+          "pl_dollar": 1431.34
+        },
+        {
+          "symbol": "LLY",
+          "pl_pct": 33.79,
+          "pl_dollar": 9721.4
+        },
+        {
+          "symbol": "TENB",
+          "pl_pct": -2.14,
+          "pl_dollar": -53.58
+        }
+      ],
+      "is_friday_close": false
     }
   ],
   "daily_pnl": [
@@ -1821,11 +1862,11 @@
       "vs_spy_pct": 1.36
     }
   ],
-  "last_monitor_run": "2026-12-11T13:15:07.986870-05:00",
+  "last_monitor_run": "2026-12-16T09:45:08.250754-05:00",
   "last_friday_cleanup": "2026-11-06T00:00:00Z",
   "last_runs": {
     "execute": "2026-12-14",
-    "monitor_midweek": "2026-12-09",
+    "monitor_midweek": "2026-12-16",
     "monitor_friday": "2026-12-11"
   }
 }
