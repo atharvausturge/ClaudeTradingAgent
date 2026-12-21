@@ -1,32 +1,32 @@
 {
-  "week_of": "2026-12-14",
-  "week_thesis": "This week defensive and consumer\u2011cyclical names, especially healthcare (XLV) and consumer discretionary (XLY), dominate as they outpace the market, while technology (XLK) remains weak. Swing\u2011trade focus should stay on sector\u2011leading stocks with analyst upside and no earnings\u2011chase risk, avoiding tech\u2011heavy names that are lagging the broader market.",
+  "week_of": "2026-12-20",
+  "week_thesis": "This week the market stays risk\u2011off, with defensive healthcare (XLV) and consumer\u2011discretionary (XLY) leading the rally while technology (XLK) remains weak. Swing\u2011trade ideas favor names in the sector\u2011leading groups that have analyst upside and no earnings\u2011chase risk, especially those buoyed by price\u2011target upgrades or positive news.",
   "buys": [
     {
-      "symbol": "CBRL",
-      "combined_score": 1.0,
-      "tech_score": 1.0,
+      "symbol": "CHWY",
+      "combined_score": 0.6365,
+      "tech_score": 0.273,
       "sentiment_score": 1.0,
-      "reasoning": "Consumer sector XLY +11.2% vs SPY gives +1; modest analyst upside",
-      "confidence": "high",
+      "reasoning": "Strong XLY sector (+12.1% vs SPY) (+1) and BofA maintains buy with higher target (+1)",
+      "confidence": "medium",
       "qty_pct": 0.18
     },
     {
-      "symbol": "ENOV",
-      "combined_score": 0.8853,
-      "tech_score": 0.771,
-      "sentiment_score": 1.0,
-      "reasoning": "Healthcare sector XLV +14% vs SPY gives +1; strong analyst upside",
-      "confidence": "high",
+      "symbol": "TRUP",
+      "combined_score": 0.6071,
+      "tech_score": 0.547,
+      "sentiment_score": 0.667,
+      "reasoning": "XLF sector +5.8% gives +1 and no news, yielding a modest upside",
+      "confidence": "medium",
       "qty_pct": 0.18
     },
     {
       "symbol": "TENB",
-      "combined_score": 0.8127,
-      "tech_score": 0.625,
-      "sentiment_score": 1.0,
-      "reasoning": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color",
-      "confidence": "high",
+      "combined_score": 0.5232,
+      "tech_score": 0.38,
+      "sentiment_score": 0.667,
+      "reasoning": "Positive price\u2011target raise and AI news (+1) but XLK sector lag caps at 6",
+      "confidence": "medium",
       "qty_pct": 0.18
     }
   ],
@@ -37,150 +37,150 @@
     "LLY"
   ],
   "hold_reasoning": {
-    "DD": "+24.7%, held 90 days",
-    "LLY": "+39.1%, held 209 days"
+    "DD": "+24.2%, held 97 days",
+    "LLY": "+32.9%, held 216 days"
   },
   "skip_reasoning": {},
   "scoring_breakdown": {
-    "CBRL": {
-      "combined": 1.0,
+    "UPBD": {
+      "combined": 0.5,
       "tech_norm": 1.0,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Consumer sector XLY +11.2% vs SPY gives +1; modest analyst upside"
-    },
-    "ENOV": {
-      "combined": 0.8853,
-      "tech_norm": 0.771,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Healthcare sector XLV +14% vs SPY gives +1; strong analyst upside"
-    },
-    "TRUP": {
-      "combined": 0.5755,
-      "tech_norm": 0.651,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Financial sector XLF neutral; slight analyst downside"
-    },
-    "TENB": {
-      "combined": 0.8127,
-      "tech_norm": 0.625,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK lagging caps at 6; price\u2011target raise adds bullish color"
-    },
-    "OSW": {
-      "combined": 0.7623,
-      "tech_norm": 0.525,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Consumer sector XLY +11.2% adds +1; modest upside"
-    },
-    "FCN": {
-      "combined": 0.5078,
-      "tech_norm": 0.516,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Industrials sector XLI neutral; news neutral"
-    },
-    "YOU": {
-      "combined": 0.4833,
-      "tech_norm": 0.467,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Tech sector XLK lagging caps at 6 but no bullish catalyst"
-    },
-    "VVV": {
-      "combined": 0.7118,
-      "tech_norm": 0.424,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Consumer sector XLY +11.2% adds +1; neutral news"
-    },
-    "AZTA": {
-      "combined": 0.6946,
-      "tech_norm": 0.389,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Healthcare sector XLV +14% adds +1; strong analyst upside"
-    },
-    "VNT": {
-      "combined": 0.6907,
-      "tech_norm": 0.381,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK lagging caps at 6; AI certification news adds bullish edge"
-    },
-    "RXO": {
-      "combined": 0.6755,
-      "tech_norm": 0.351,
-      "sentiment_norm": 1.0,
-      "ai_raw_score": 6,
-      "ai_reason": "Industrials sector XLI neutral; Gartner MQ leader news adds +1"
-    },
-    "BOX": {
-      "combined": 0.423,
-      "tech_norm": 0.346,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Tech sector XLK lagging caps at 6; no catalyst, stays at baseline"
-    },
-    "EPAM": {
-      "combined": 0.4098,
-      "tech_norm": 0.32,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Tech sector XLK lagging caps at 6; no catalyst"
-    },
-    "PTC": {
-      "combined": 0.1446,
-      "tech_norm": 0.289,
       "sentiment_norm": 0.0,
       "ai_raw_score": 4,
-      "ai_reason": "Tech sector XLK lagging caps at 6; insider sale negative sentiment reduces score"
+      "ai_reason": "Downgrade news and XLK sector lagging (-8.6% vs SPY) caps score"
     },
-    "ATEN": {
-      "combined": 0.3069,
-      "tech_norm": 0.114,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Tech sector XLK lagging caps at 6; pricing offering neutral"
-    },
-    "ACM": {
-      "combined": 0.3064,
-      "tech_norm": 0.113,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Industrials sector XLI neutral; operational update neutral"
-    },
-    "NXST": {
-      "combined": 0.301,
-      "tech_norm": 0.102,
-      "sentiment_norm": 0.5,
-      "ai_raw_score": 5,
-      "ai_reason": "Comm Services XLC +7.6% adds +1 but merger freeze news drags back to baseline"
-    },
-    "PGNY": {
-      "combined": 0.524,
-      "tech_norm": 0.048,
-      "sentiment_norm": 1.0,
+    "TRUP": {
+      "combined": 0.6071,
+      "tech_norm": 0.547,
+      "sentiment_norm": 0.667,
       "ai_raw_score": 6,
-      "ai_reason": "Healthcare sector XLV +14% adds +1; modest analyst upside"
+      "ai_reason": "XLF sector +5.8% gives +1 and no news, yielding a modest upside"
     },
-    "ACN": {
-      "combined": 0.5059,
-      "tech_norm": 0.012,
-      "sentiment_norm": 1.0,
+    "FCN": {
+      "combined": 0.3601,
+      "tech_norm": 0.387,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "Neutral sector (+3.1% XLI) and no news keep score neutral"
+    },
+    "TENB": {
+      "combined": 0.5232,
+      "tech_norm": 0.38,
+      "sentiment_norm": 0.667,
       "ai_raw_score": 6,
-      "ai_reason": "Tech sector XLK lagging caps at 6; multiple positive Accenture news adds bullish color"
+      "ai_reason": "Positive price\u2011target raise and AI news (+1) but XLK sector lag caps at 6"
+    },
+    "CHTR": {
+      "combined": 0.5079,
+      "tech_norm": 0.349,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "XLC sector +6.6% (+1) and raised price targets (+1) but XLK lag caps at 6"
+    },
+    "CHWY": {
+      "combined": 0.6365,
+      "tech_norm": 0.273,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 7,
+      "ai_reason": "Strong XLY sector (+12.1% vs SPY) (+1) and BofA maintains buy with higher target (+1)"
+    },
+    "ENOV": {
+      "combined": 0.4474,
+      "tech_norm": 0.228,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "XLV sector +10% (+1) with no news"
+    },
+    "RXO": {
+      "combined": 0.2748,
+      "tech_norm": 0.216,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "Neutral XLI sector and no news"
     },
     "BAH": {
-      "combined": 0.25,
-      "tech_norm": 0.0,
-      "sentiment_norm": 0.5,
+      "combined": 0.4186,
+      "tech_norm": 0.171,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "Neutral XLI sector and Truist raises target (+1)"
+    },
+    "BOX": {
+      "combined": 0.4106,
+      "tech_norm": 0.154,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "AI collaboration news (+1) but XLK sector lag caps at 6"
+    },
+    "GEN": {
+      "combined": 0.3978,
+      "tech_norm": 0.129,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "Wells Fargo and Evercore raise targets (+1) but XLK sector lag caps at 6"
+    },
+    "PTC": {
+      "combined": 0.2224,
+      "tech_norm": 0.111,
+      "sentiment_norm": 0.333,
       "ai_raw_score": 5,
-      "ai_reason": "Industrials sector XLI neutral; price >10% above analyst target caps score at 5"
+      "ai_reason": "XLK sector lag but no news, score stays neutral"
+    },
+    "EPAM": {
+      "combined": 0.208,
+      "tech_norm": 0.083,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "XLK sector lag and no news, neutral"
+    },
+    "BILL": {
+      "combined": 0.3619,
+      "tech_norm": 0.057,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "Danske Bank raises target (+1) but XLK sector lag caps at 6"
+    },
+    "PSN": {
+      "combined": 0.1908,
+      "tech_norm": 0.048,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "XLK sector lag and neutral CFO appointment news"
+    },
+    "PGNY": {
+      "combined": 0.1872,
+      "tech_norm": 0.041,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "XLV sector +10% (+1) offset by downgrade to Hold (-1)"
+    },
+    "OSW": {
+      "combined": 0.5189,
+      "tech_norm": 0.038,
+      "sentiment_norm": 1.0,
+      "ai_raw_score": 7,
+      "ai_reason": "XLY sector +12.1% (+1) and Truist raises target (+1)"
+    },
+    "OPCH": {
+      "combined": 0.3366,
+      "tech_norm": 0.007,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "XLV sector +10% (+1) with no news"
+    },
+    "PRVA": {
+      "combined": 0.1676,
+      "tech_norm": 0.002,
+      "sentiment_norm": 0.333,
+      "ai_raw_score": 5,
+      "ai_reason": "XLV sector +10% (+1) offset by lawsuit news (-1)"
+    },
+    "ACM": {
+      "combined": 0.3333,
+      "tech_norm": 0.0,
+      "sentiment_norm": 0.667,
+      "ai_raw_score": 6,
+      "ai_reason": "Neutral XLI sector and Barclays upgrade (+1)"
     }
   }
 }
