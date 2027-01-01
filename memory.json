@@ -1462,17 +1462,6 @@
   ],
   "daily_pnl": [
     {
-      "date": "2026-10-05",
-      "equity": 103182.82,
-      "daily_pl_dollar": 748.25,
-      "daily_pl_pct": 0.73,
-      "open_positions": 5,
-      "realized_today_dollar": 0,
-      "invested_pct": 95.5,
-      "spy_daily_pct": 0.67,
-      "vs_spy_pct": 0.06
-    },
-    {
       "date": "2026-10-06",
       "equity": 102865.65,
       "daily_pl_dollar": -161.11,
@@ -2123,6 +2112,17 @@
       "invested_pct": 75.4,
       "spy_daily_pct": -0.9,
       "vs_spy_pct": 0.28
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 82547.29,
+      "daily_pl_dollar": -631.84,
+      "daily_pl_pct": -0.76,
+      "open_positions": 3,
+      "realized_today_dollar": 0,
+      "invested_pct": 75.2,
+      "spy_daily_pct": -0.85,
+      "vs_spy_pct": 0.09
     }
   ],
   "last_monitor_run": "2026-12-30T09:45:09.955794-05:00",
